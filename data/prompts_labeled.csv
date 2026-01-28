@@ -1,0 +1,31 @@
+prompt,difficulty,category,word_count,has_code,has_math
+"What is the capital of France?",simple,factual,6,false,false
+"Define photosynthesis",simple,factual,2,false,false
+"Who invented the telephone?",simple,factual,4,false,false
+"List the planets in our solar system",simple,factual,7,false,false
+"What year did World War 2 end?",simple,factual,7,false,false
+"Explain how machine learning algorithms work",moderate,technical,6,false,false
+"Compare and contrast Python and JavaScript",moderate,technical,6,false,false
+"Summarize the key points of the French Revolution",moderate,analysis,8,false,false
+"How does blockchain technology ensure security?",moderate,technical,6,false,false
+"Analyze the themes in Shakespeare's Hamlet",moderate,analysis,6,false,false
+"Write a Python function to implement binary search with error handling",complex,programming,11,true,false
+"Design a microservices architecture for an e-commerce platform",complex,architecture,8,false,false
+"Implement a neural network from scratch in Python",complex,programming,8,true,false
+"Debug this code and explain the memory leak issue",complex,programming,9,true,false
+"Create an algorithm to optimize delivery routes for 100 trucks",complex,algorithm,10,true,true
+"Prove that the square root of 2 is irrational",complex,math,9,false,true
+"Write comprehensive unit tests for a REST API",complex,programming,8,true,false
+"Explain quantum entanglement and its implications for computing",complex,science,8,false,false
+"Design a database schema for a social media application",complex,architecture,9,false,false
+"Implement a concurrent task scheduler in Rust",complex,programming,7,true,false
+"What time is it?",simple,factual,4,false,false
+"Tell me a joke",simple,creative,4,false,false
+"Translate 'hello' to Spanish",simple,translation,4,false,false
+"What's 2+2?",simple,math,2,false,true
+"Describe the water cycle",moderate,science,4,false,false
+"How do I make pasta?",simple,howto,5,false,false
+"Explain the theory of relativity",moderate,science,5,false,false
+"Write a haiku about nature",moderate,creative,5,false,false
+"What are the benefits of meditation?",simple,health,6,false,false
+"Create a marketing strategy for a startup",complex,business,7,false,false
